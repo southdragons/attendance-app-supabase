@@ -5,116 +5,41 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="robots" content="noindex, nofollow">
 <meta name="referrer" content="no-referrer">
-<title>South Dragons 出欠連絡（新しいアドレスに移りました）</title>
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'sha256-kPISa2KTj4d+5v1NMC/AZftrcc0XozThiCYYrlKsdRc='; img-src data:; base-uri 'none'; form-action 'none'">
+<meta name="color-scheme" content="light dark">
+<title>出欠連絡システムが新しくなりました | South Dragons_J.B.C.</title>
+<link rel="icon" href="data:,">
 <style>
-  :root { --main:#142C4C; --bg:#F4F6FA; --card:#fff; --ink:#0F1B2D; --sub:#5B6679; --sep:#E3E7EE; --absent:#C82333; --ok:#15803D; color-scheme: light dark; }
-  @media (prefers-color-scheme: dark) { :root { --bg:#0B1220; --card:#141D2E; --ink:#E8EDF5; --sub:#A3AEC2; --sep:#26324A; --main:#3B6FB6; } }
-  * { box-sizing: border-box; }
-  body { margin:0; background:var(--bg); color:var(--ink); font: 16px/1.6 -apple-system, BlinkMacSystemFont, "Hiragino Sans", "Noto Sans JP", sans-serif; }
-  header { background:#142C4C; color:#fff; padding: calc(12px + env(safe-area-inset-top)) 16px 12px; font-weight:700; letter-spacing:.04em; }
-  main { max-width:560px; margin:0 auto; padding:16px 16px calc(32px + env(safe-area-inset-bottom)); }
-  .card { background:var(--card); border:1px solid var(--sep); border-radius:14px; padding:16px; margin-top:12px; }
-  h1 { font-size:20px; margin:8px 0 4px; } h2 { font-size:17px; margin:0 0 8px; }
-  .sub { color:var(--sub); font-size:14px; }
-  .btn { display:block; width:100%; min-height:48px; border-radius:12px; border:0; font:inherit; font-weight:700; text-align:center; text-decoration:none; padding:12px; cursor:pointer; }
-  .pri { background:var(--main); color:#fff; } .soft { background:transparent; color:var(--ink); border:1px solid var(--sep); margin-top:8px; }
-  .danger { background:transparent; color:var(--absent); border:1px solid var(--absent); width:auto; min-height:40px; padding:6px 14px; }
-  ul { list-style:none; margin:0; padding:0; } li { display:flex; gap:12px; align-items:center; padding:10px 0; border-top:1px solid var(--sep); } li:first-child { border-top:0; }
-  li .who { flex:1; min-width:0; } .msg { padding:12px; border-radius:12px; margin-top:12px; font-size:15px; } .ok { background:#E8F6EE; color:#14532D; } .err { background:#FDECEE; color:#7F1D1D; }
-  dialog { border:0; border-radius:16px; padding:20px; max-width:340px; background:var(--card); color:var(--ink); } dialog::backdrop { background:rgba(0,0,0,.45); }
-  [hidden] { display:none !important; }
+:root { color-scheme: light dark; --navy: #142C4C; --gold: #F2B630; --btn: #142C4C; --bg: #F4F6FA; --card: #FFFFFF; --ink: #0F1B2D; --sub: #5B6679; --sep: #E3E7EE; --focus: #2563EB; }
+@media (prefers-color-scheme: dark) { :root { --btn: #2D5EA8; --bg: #0B1322; --card: #152036; --ink: #E9EEF7; --sub: #A3AEC2; --sep: #263555; --focus: #82AEFF; } }
+* { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; background: var(--bg); }
+body { margin: 0; background: var(--bg); color: var(--ink); font: 16px/1.7 -apple-system, BlinkMacSystemFont, "Hiragino Sans", "Hiragino Kaku Gothic ProN", "Noto Sans JP", system-ui, sans-serif; overflow-wrap: anywhere; }
+header { background: var(--navy); color: #fff; border-bottom: 3px solid var(--gold); padding: env(safe-area-inset-top) env(safe-area-inset-right) 0 env(safe-area-inset-left); }
+.in { max-width: 36rem; margin: 0 auto; padding: 12px 16px; display: flex; align-items: center; gap: 10px; font-weight: 800; font-style: italic; letter-spacing: .04em; }
+svg { width: 30px; height: 30px; flex: none; }
+main { max-width: 36rem; margin: 0 auto; padding: 24px calc(16px + env(safe-area-inset-right)) calc(32px + env(safe-area-inset-bottom)) calc(16px + env(safe-area-inset-left)); }
+.card { background: var(--card); border: 1px solid var(--sep); border-radius: 16px; padding: 24px 20px; }
+h1 { font-size: 22px; line-height: 1.4; margin: 0 0 16px; }
+h1 span { display: inline-block; }
+p { margin: 0 0 8px; }
+.btn { display: flex; align-items: center; justify-content: center; min-height: 56px; margin: 24px 0; padding: 12px 16px; border-radius: 14px; background: var(--btn); color: #fff; font-size: 17px; font-weight: 700; line-height: 1.4; text-align: center; text-decoration: none; }
+.btn:focus-visible { outline: 3px solid var(--focus); outline-offset: 3px; }
+.note { margin: 0; padding-top: 16px; border-top: 1px solid var(--sep); color: var(--sub); font-size: 14px; }
+footer { margin-top: 20px; text-align: center; color: var(--sub); font-size: 13px; }
 </style>
 </head>
 <body>
-<header>SOUTH DRAGONS 出欠連絡</header>
+<header><div class="in"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#F2B630"/><g fill="none" stroke="#142C4C" stroke-width="1.6" stroke-linecap="round"><circle cx="12" cy="12" r="7"/><path d="M7.2 7.2c2.2 2.8 2.2 6.8 0 9.6M16.8 7.2c-2.2 2.8-2.2 6.8 0 9.6"/></g></svg><span>SOUTH DRAGONS</span></div></header>
 <main>
-  <h1>新しいアドレスに移りました</h1>
-  <p class="sub">出欠の連絡は、新しいアドレスからお願いします。この端末で以前に送った連絡も、新しいアドレスで確認できるように引き継げます。</p>
-  <a id="go" class="btn pri" href="https://southdragons.nattybase.com/" data-testid="go-new">新しいアドレスを開く</a>
-  <p id="loading" class="sub" hidden>確認しています…</p>
-
-  <section id="legacy" class="card" hidden data-testid="legacy-section">
-    <h2>以前の画面で送った連絡の取消</h2>
-    <p class="sub">この端末から以前の画面で送った、今日以降の連絡です。取り消す場合は、ここで取り消してください（新しいアドレスからは取り消せません）。</p>
-    <ul id="list"></ul>
-  </section>
-  <div id="msg" class="msg" role="status" hidden data-testid="legacy-message"></div>
-  <div id="loaderr" class="msg err" role="alert" hidden>以前の連絡を確認できませんでした。<button id="retry" class="btn soft">もう一度</button></div>
+<div class="card">
+<h1><span>出欠連絡システムが</span><span>新しくなりました</span></h1>
+<p>こちらの出欠連絡システムは運用を終了しました。</p>
+<p>今後は新しい出欠連絡システムをご利用ください。</p>
+<a class="btn" href="https://southdragons.nattybase.com/">新しい出欠連絡システムへ</a>
+<p class="note">ブックマークやホーム画面に登録されている方は、新しいページへの変更をお願いします。</p>
+</div>
+<footer>South Dragons_J.B.C.</footer>
 </main>
-<dialog id="dlg">
-  <p style="margin:0 0 4px;font-weight:700">この連絡を取り消しますか？</p>
-  <p id="dlgText" style="margin:0 0 12px"></p>
-  <p class="sub" style="margin:0 0 12px">取り消すと元に戻せません。</p>
-  <button id="ok" class="btn pri" style="background:var(--absent)" data-testid="dialog-ok">取り消す</button>
-  <button id="cancel" class="btn soft">やめる</button>
-</dialog>
-<script>
-(function () {
-  'use strict'
-  var NEW = 'https://southdragons.nattybase.com/'
-  var SB_URL = 'https://flwwmfehxdmtomgkcdxm.supabase.co', SB_KEY = 'sb_publishable_bYtNE2S6GQ4p6B1blPJhnw_GeTRyp4a'
-  var configured = /^https:\/\/[a-z0-9]{20}\.supabase\.co$/.test(SB_URL) && SB_KEY.indexOf('__') !== 0
-  var $ = function (id) { return document.getElementById(id) }
-  var uid = null
-  try { var v = localStorage.getItem('userId'); if (v && /^user-[a-z0-9]{1,16}$/.test(v)) uid = v } catch (e) {}
-  // 端末 ID はフラグメント（#）でだけ渡す。サーバー・アクセスログ・Referer には送られない。旧キーは消さない
-  var next = /history/.test(location.hash) ? '/history' : '/'
-  var target = uid ? NEW + '#/import?uid=' + encodeURIComponent(uid) + '&next=' + encodeURIComponent(next) : NEW
-  $('go').href = target
-  $('go').addEventListener('click', function (e) { e.preventDefault(); location.replace(target) })
-
-  function jstToday() { var d = new Date(Date.now() + 9 * 3600000); return d.toISOString().slice(0, 10) }
-  function jpDate(s) { var p = s.split('-'); var w = '日月火水木金土'[new Date(+p[0], +p[1] - 1, +p[2]).getDay()]; return (+p[1]) + '月' + (+p[2]) + '日（' + w + '）' }
-  function show(text, ok) { var m = $('msg'); m.textContent = text; m.className = 'msg ' + (ok ? 'ok' : 'err'); m.hidden = false }
-  function api(path, init) {
-    init = init || {}
-    init.headers = Object.assign({ apikey: SB_KEY, Accept: 'application/json' }, init.headers || {})
-    init.cache = 'no-store'; init.referrerPolicy = 'no-referrer'
-    return fetch(SB_URL + '/rest/v1/' + path, init).then(function (r) { if (!r.ok) throw new Error('http ' + r.status); return r.json() })
-  }
-  var rows = [], pending = null
-  function render() {
-    var ul = $('list'); ul.textContent = ''
-    rows.forEach(function (r) {
-      var li = document.createElement('li'); li.setAttribute('data-testid', 'legacy-row')
-      var who = document.createElement('div'); who.className = 'who'
-      var b = document.createElement('b'); b.textContent = r.name
-      var s = document.createElement('div'); s.className = 'sub'; s.textContent = jpDate(r.date) + '　' + r.status
-      who.appendChild(b); who.appendChild(s)
-      var btn = document.createElement('button'); btn.className = 'btn danger'; btn.textContent = '取消'; btn.setAttribute('data-testid', 'legacy-cancel')
-      btn.addEventListener('click', function () { pending = r; $('dlgText').textContent = jpDate(r.date) + '　' + r.name; $('dlg').showModal() })
-      li.appendChild(who); li.appendChild(btn); ul.appendChild(li)
-    })
-    $('legacy').hidden = rows.length === 0
-  }
-  function load(autoGo) {
-    $('loaderr').hidden = true; $('loading').hidden = false
-    // 旧画面で送った行（取消用ハッシュがない）だけ。端末 ID はこの端末の旧画面と同じ条件で使う
-    var q = 'attendance?select=id,name,date,status&user_id=eq.' + encodeURIComponent(uid) + '&date=gte.' + jstToday() + '&cancel_token_hash=is.null&order=date.asc,created_at.asc'
-    return api(q).then(function (data) {
-      rows = Array.isArray(data) ? data : []
-      $('loading').hidden = true; render()
-      // 取り消せる以前の連絡がなければ、そのまま新しいアドレスの確認画面へ移る
-      if (autoGo && rows.length === 0) location.replace(target)
-    }).catch(function () { $('loading').hidden = true; $('loaderr').hidden = false })
-  }
-  $('retry').addEventListener('click', function () { load(false) })
-  $('cancel').addEventListener('click', function () { pending = null; $('dlg').close() })
-  $('ok').addEventListener('click', function () {
-    var r = pending; if (!r) return
-    $('ok').disabled = true
-    // 取消用ハッシュのない行だけを対象にする（新方式の行は DB の制限でも消せない）。消えた行を返してもらい、0 件を見分ける
-    api('attendance?id=eq.' + encodeURIComponent(r.id) + '&cancel_token_hash=is.null', { method: 'DELETE', headers: { Prefer: 'return=representation' } })
-      .then(function (deleted) {
-        if (Array.isArray(deleted) && deleted.length === 1) show('取り消しました：' + jpDate(r.date) + ' ' + r.name, true)
-        else show('取り消せませんでした。すでに取り消されているか、この画面からは取り消せない連絡です。', false)
-      })
-      .catch(function () { show('通信できませんでした。もう一度お試しください。', false) })
-      .then(function () { $('ok').disabled = false; pending = null; $('dlg').close(); return load(false) })
-  })
-  if (uid && configured) load(true)
-  else if (uid) location.replace(target)
-})()
-</script>
 </body>
 </html>
